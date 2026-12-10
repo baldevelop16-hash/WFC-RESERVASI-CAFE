@@ -286,7 +286,7 @@ function finishBooking(sel, n, end) {
     c +
     "</b>. Tunjukkan ke kasir saat tiba.</div>";
   $("detail").innerHTML =
-    '<h2><img src="https://api.iconify.design/lucide:clipboard-list.svg" alt="clipboard-list" width="24" height="24" /> Detail Meja</h2><div class="empty">Meja kini berwarna merah di denah.</div>';
+    '<h2><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjx0aXRsZT5jbGlwYm9hcmQtbGlzdDwvdGl0bGU+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmY3YWI2IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS13aWR0aD0iMiI+PHJlY3Qgd2lkdGg9IjgiIGhlaWdodD0iNCIgeD0iOCIgeT0iMiIgcng9IjEiIHJ5PSIxIi8+PHBhdGggZD0iTTE2IDRoMmEyIDIgMCAwIDEgMiAydjE0YTIgMiAwIDAgMS0yIDJINmEyIDIgMCAwIDEtMi0yVjZhMiAyIDAgMCAxIDItMmgybTQgN2g0bS00IDVoNG0tOC01aC4wMU04IDE2aC4wMSIvPjwvZz48L3N2Zz4=" alt="clipboard-list" width="24" height="24" /> Detail Meja</h2><div class="empty">Meja kini berwarna merah di denah.</div>';
 }
 
 function opts() {
